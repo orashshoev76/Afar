@@ -148,8 +148,8 @@
 // function get(obj) {
 //   const papar = Object.keys(obj).sort(); 
 //   const myxexe = {};
-//   for (let key of papar) {
-//     myxexe[key] = obj[key]; 
+//   for (let i of papar) {
+//     myxexe[i] = obj[i]; 
 //   }
 //   return myxexe;
 // }
@@ -166,8 +166,11 @@
 
 // task 5.5
 // function get(arr) {
-//    let kal = Object.keys(arr).map(a => a.toUpperCase())
-//    return kal 
+//    let a = {}
+//    for(let i in arr){
+//     a[i.toLocaleUpperCase()] = arr[i]
+//    }
+//    return a
 // }
 // console.log(get( {name: "Alice", age: 25}))
 
